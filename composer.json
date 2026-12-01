@@ -1,0 +1,11 @@
+{
+    "name": "aprendiz/pokemon-automatico",
+    "description": "Taller PSR automatico criaturas",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "": "src/"
+        }
+    },
+    "require": {}
+}
